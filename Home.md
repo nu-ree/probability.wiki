@@ -9,7 +9,7 @@
 * 연속확률변수(Continuous Random Variable):  취할 수 있는 값의 수가 무한한(infinite) 확률 변수
 
 ### 2.2. Probability Mass Function
-**PMF 계산 방법 **
+**PMF 계산 방법**
 - 1) 사건으로 인해 발생할 수 있는 모든 결과(outcomes)를 적는다. {X=x}
 - 2) 각 결과(outcomes)에 확률을 부여한다 px(x)=
 
