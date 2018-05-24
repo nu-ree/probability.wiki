@@ -1,14 +1,14 @@
 # Probability
 ## 2. Discrete Random Variable
 
-2.1. Basic Concepts
+**2.1. Basic Concepts**
 * 확률 변수(Random Variable): 일정한 확률을 가지고 발생하는 사건(event)에 수치를 부여한 것
 e.g., "주사위 두 번 던졌을 때 나온 수의 합", "두 번 던졌을 때 6이 나온 횟수","주사위를 5번 던져서 앞이 나온 횟수"
 
 * 이산확률변수(Discrete Random Variable): 취할 수 있는 값의 수가 유한한(finite & countably infinite) 확률 변수
 * 연속확률변수(Continuous Random Variable):  취할 수 있는 값의 수가 무한한(infinite) 확률 변수
 
-2.2. Probability Mass Function 
+**2.2. Probability Mass Function **
 * PMF 계산 방법 
 	1) 사건으로 인해 발생할 수 있는 모든 결과(outcomes)를 적는다. {X=x}
 	2) 각 결과(outcomes)에 확률을 부여한다 px(x)=
