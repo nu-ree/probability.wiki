@@ -9,20 +9,20 @@
 * 연속확률변수(Continuous Random Variable):  취할 수 있는 값의 수가 무한한(infinite) 확률 변수
 
 ### 2.2. Probability Mass Function
-*** PMF 계산 방법 **
+**PMF 계산 방법 **
 - 1) 사건으로 인해 발생할 수 있는 모든 결과(outcomes)를 적는다. {X=x}
 - 2) 각 결과(outcomes)에 확률을 부여한다 px(x)=
 
-** The Bernoulli Random Variable**
+**The Bernoulli Random Variable**
 - 1) 한 번의 시행에서 오직 두 종류의 상호배타적 결과만 가능
 - 2) 각 확률 변수가 취할 확률은 시행횟수에 관계없이 일정하다
 - e.g., "정치인 A를 지지한다 or 지지하지 않는다", "구매한다 or 안한다", "기계가 작동한다 or 안한다"
 
-** The Binomial Random Variable**
+**The Binomial Random Variable**
 - 1회 시행에서의 확률 과정이 베르누이 과정일 때, n회 시행 중 특정 사건 발생 횟수로 정의하는 확률변수
 - 여러 베르누이 확률변수의 결합과 같은 것. 
 > PMF = px(k) = P(X=k) nCk*p^k*(1-p)*(1-k) = (n!/(n-k)!k!)*p^k*(1-p)^(n-k)
 
-** The Geometric Random Variable (기하확률변수)**
+**The Geometric Random Variable (기하확률변수)**
 - 어떤 사건이 일어날 때까지의 횟수로 정의하는 확률변수
 > PMF = px(k)= (1-p)^k
